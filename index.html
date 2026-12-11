@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থা</title>
+  <meta name="description" content="শিক্ষা, সেবা ও ঐক্যের অঙ্গীকারে টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থার অফিসিয়াল ওয়েবসাইট।">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Hind Siliguri', 'sans-serif'] },
+          colors: { forest: '#0b5d3b', gold: '#c59b27' }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="font-sans bg-[#fafaf7] text-slate-900">
+  <header class="sticky top-0 z-40 border-b border-emerald-900/10 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+      <button onclick="showPage('home')" class="flex items-center gap-3 text-left">
+        <div class="grid h-12 w-12 place-items-center rounded-full border-2 border-gold bg-forest text-lg font-bold text-amber-100">TUS</div>
+        <div>
+          <div class="text-sm font-bold text-forest sm:text-lg">টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থা</div>
+          <div class="text-xs font-semibold text-amber-700">স্থাপিত: ২০২৬ • শিক্ষা • সেবা • ঐক্য</div>
+        </div>
+      </button>
+      <nav class="hidden items-center gap-2 lg:flex">
+        <button data-nav="home" onclick="showPage('home')" class="nav rounded-xl px-3 py-2 text-sm font-semibold">হোম</button>
+        <button data-nav="notice" onclick="showPage('notice')" class="nav rounded-xl px-3 py-2 text-sm font-semibold">নোটিশ</button>
+        <button data-nav="constitution" onclick="showPage('constitution')" class="nav rounded-xl px-3 py-2 text-sm font-semibold">গঠনতন্ত্র</button>
+        <button data-nav="join" onclick="showPage('join')" class="nav rounded-xl px-3 py-2 text-sm font-semibold">সদস্য ফর্ম</button>
+        <button data-nav="admin" onclick="showPage('admin')" class="rounded-xl bg-forest px-4 py-2 text-sm font-bold text-amber-100">এডমিন</button>
+      </nav>
+      <button onclick="toggleMenu()" class="grid h-10 w-10 place-items-center rounded-xl bg-emerald-50 text-xl text-forest lg:hidden" aria-label="মেনু">☰</button>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-emerald-100 px-4 py-3 lg:hidden">
+      <div class="grid gap-2">
+        <button onclick="showPage('home'); toggleMenu()" class="rounded-xl bg-emerald-50 px-4 py-2 text-left font-semibold">হোম</button>
+        <button onclick="showPage('notice'); toggleMenu()" class="rounded-xl px-4 py-2 text-left font-semibold hover:bg-emerald-50">নোটিশ</button>
+        <button onclick="showPage('constitution'); toggleMenu()" class="rounded-xl px-4 py-2 text-left font-semibold hover:bg-emerald-50">গঠনতন্ত্র</button>
+        <button onclick="showPage('join'); toggleMenu()" class="rounded-xl px-4 py-2 text-left font-semibold hover:bg-emerald-50">সদস্য ফর্ম</button>
+        <button onclick="showPage('admin'); toggleMenu()" class="rounded-xl bg-forest px-4 py-2 text-left font-bold text-amber-100">এডমিন প্যানেল</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-8">
+    <section data-page="home" class="page space-y-8">
+      <div class="overflow-hidden rounded-3xl bg-gradient-to-br from-[#063a24] via-forest to-emerald-800 px-6 py-10 text-white shadow-xl sm:px-10">
+        <div class="max-w-3xl space-y-4">
+          <div class="inline-flex rounded-full border border-amber-300/40 bg-gold/20 px-4 py-1.5 text-xs font-semibold text-amber-100">অরাজনৈতিক • শিক্ষামূলক • সেবামূলক সংগঠন</div>
+          <h1 class="text-3xl font-bold leading-tight sm:text-5xl">টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থা</h1>
+          <p class="text-xl font-bold text-amber-300">শিক্ষা • সেবা • ঐক্য</p>
+          <p class="max-w-2xl leading-relaxed text-emerald-100">টোরাগড় উত্তরপাড়া ও আশপাশের শিক্ষার্থীদের নৈতিক চরিত্র গঠন, শিক্ষার প্রসার, মানবিক সেবা এবং ভ্রাতৃত্ববোধ সুদৃঢ় করার প্রত্যয়ে প্রতিষ্ঠিত একটি আদর্শ ছাত্র কল্যাণ সংস্থা।</p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button onclick="showPage('join')" class="rounded-xl bg-gold px-5 py-3 font-bold text-[#063a24]">সদস্য হতে আবেদন করুন</button>
+            <button onclick="showPage('constitution')" class="rounded-xl border border-white/30 bg-white/10 px-5 py-3 font-semibold">গঠনতন্ত্র দেখুন</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="rounded-2xl border border-amber-200 bg-amber-50 p-6">
+          <div class="text-3xl">🕌</div>
+          <h2 class="mt-3 text-xl font-bold text-forest">৪০ দিন সালাত ক্যাম্পেইন</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-700">শিশু-কিশোরদের জামাতে সালাত ও নৈতিকতায় উদ্বুদ্ধ করতে শুরু: ১১ ডিসেম্বর।</p>
+        </article>
+        <article class="rounded-2xl border border-emerald-100 bg-white p-6 shadow-sm">
+          <div class="text-3xl">📚</div>
+          <h2 class="mt-3 text-xl font-bold text-forest">শিক্ষা সহায়তা</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-700">পড়াশোনায় উৎসাহ, শিক্ষা উপকরণ সহায়তা ও ক্যারিয়ার দিকনির্দেশনা।</p>
+        </article>
+        <article class="rounded-2xl border border-emerald-100 bg-white p-6 shadow-sm">
+          <div class="text-3xl">🤝</div>
+          <h2 class="mt-3 text-xl font-bold text-forest">মানবিক সেবা</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-700">অসহায় মানুষের পাশে দাঁড়ানো ও জরুরি রক্তদান সমন্বয়।</p>
+        </article>
+      </div>
+
+      <section class="rounded-3xl border border-emerald-900/10 bg-white p-6 shadow-sm">
+        <div class="flex items-center justify-between border-b border-emerald-100 pb-4">
+          <div>
+            <h2 class="text-2xl font-bold text-forest">নোটিশ বোর্ড</h2>
+            <p class="text-sm text-slate-600">সংস্থার সাম্প্রতিক ঘোষণা</p>
+          </div>
+          <button onclick="showPage('notice')" class="text-sm font-bold text-forest">সব নোটিশ →</button>
+        </div>
+        <div id="home-notices" class="grid gap-4 pt-5 md:grid-cols-2"></div>
+      </section>
+    </section>
+
+    <section data-page="notice" class="page hidden space-y-5">
+      <div class="rounded-3xl border border-emerald-900/10 bg-white p-6 shadow-sm">
+        <h1 class="text-3xl font-bold text-forest">নোটিশ বোর্ড</h1>
+        <p class="mt-1 text-sm text-slate-600">সংস্থার সাম্প্রতিক ঘোষণা ও ক্যাম্পেইনের তথ্য</p>
+      </div>
+      <div id="notice-list" class="space-y-4"></div>
+    </section>
+
+    <section data-page="constitution" class="page hidden space-y-5">
+      <div class="rounded-3xl border border-emerald-900/10 bg-white p-6 shadow-sm">
+        <h1 class="text-3xl font-bold text-forest">মূল নীতিমালা ও গঠনতন্ত্র</h1>
+        <p class="mt-2 text-slate-600">টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থার পরিচালনামূলক মূলনীতি।</p>
+      </div>
+      <div class="grid gap-4">
+        <article class="rounded-2xl border border-emerald-900/10 bg-white p-6">
+          <h2 class="text-xl font-bold text-forest">১. সংস্থার পরিচিতি</h2>
+          <p class="mt-2 leading-relaxed text-slate-700">সংস্থাটি একটি অরাজনৈতিক, অলাভজনক, শিক্ষামূলক ও সেবামূলক ছাত্র কল্যাণ সংগঠন।</p>
+        </article>
+        <article class="rounded-2xl border border-emerald-900/10 bg-white p-6">
+          <h2 class="text-xl font-bold text-forest">২. মূল লক্ষ্য</h2>
+          <p class="mt-2 leading-relaxed text-slate-700">শিক্ষা, নৈতিকতা, সমাজসেবা, তরুণদের নেতৃত্ব গঠন এবং সামাজিক ঐক্য প্রতিষ্ঠা।</p>
+        </article>
+        <article class="rounded-2xl border border-emerald-900/10 bg-white p-6">
+          <h2 class="text-xl font-bold text-forest">৩. সদস্যপদ ও মাসিক চাঁদা</h2>
+          <p class="mt-2 leading-relaxed text-slate-700">নির্ধারিত মাসিক চাঁদা <strong>৳৫০</strong>। চাঁদা স্বচ্ছভাবে কোষাধ্যক্ষের নিকট জমা ও হিসাব সংরক্ষণ করতে হবে।</p>
+        </article>
+        <article class="rounded-2xl border border-emerald-900/10 bg-white p-6">
+          <h2 class="text-xl font-bold text-forest">৪. শৃঙ্খলা ও জবাবদিহি</h2>
+          <p class="mt-2 leading-relaxed text-slate-700">সব সদস্য সংস্থার নিয়ম মেনে চলবেন এবং কার্যনির্বাহী কমিটির সম্মতিতে সিদ্ধান্ত গ্রহণ করা হবে।</p>
+        </article>
+      </div>
+    </section>
+
+    <section data-page="join" class="page hidden">
+      <div class="mx-auto max-w-4xl rounded-3xl border border-emerald-900/10 bg-white p-6 shadow-sm sm:p-8">
+        <div class="border-b border-emerald-100 pb-5">
+          <span class="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-forest">সদস্যপদ নিবন্ধন</span>
+          <h1 class="mt-3 text-3xl font-bold text-forest">সদস্যপদ আবেদন ফর্ম</h1>
+          <p class="mt-1 text-sm text-slate-600">নিচের তথ্যগুলো সঠিকভাবে পূরণ করুন।</p>
+          <div class="mt-4 rounded-2xl border border-amber-300 bg-amber-50 p-4">
+            <div class="text-sm font-bold text-amber-800">নির্ধারিত মাসিক চাঁদা: ৳৫০</div>
+          </div>
+        </div>
+        <form id="membership-form" class="mt-6 grid gap-4 sm:grid-cols-2">
+          <label class="space-y-1 text-sm font-semibold">পূর্ণ নাম (বাংলায়)<input name="name" required class="field" placeholder="মো. আপনার নাম"></label>
+          <label class="space-y-1 text-sm font-semibold">পিতার নাম<input name="father" required class="field" placeholder="পিতার নাম"></label>
+          <label class="space-y-1 text-sm font-semibold">জন্ম তারিখ<input name="dob" type="date" required class="field"></label>
+          <label class="space-y-1 text-sm font-semibold">রক্তের গ্রুপ
+            <select name="blood" required class="field">
+              <option value="">নির্বাচন করুন</option>
+              <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+              <option>O+</option><option>O-</option><option>AB+</option><option>AB-</option>
+            </select>
+          </label>
+          <label class="space-y-1 text-sm font-semibold">মোবাইল নম্বর<input name="phone" type="tel" required class="field" placeholder="01XXXXXXXXX"></label>
+          <label class="space-y-1 text-sm font-semibold">শিক্ষা প্রতিষ্ঠান / পেশা<input name="institution" required class="field" placeholder="প্রতিষ্ঠানের নাম"></label>
+          <label class="space-y-1 text-sm font-semibold sm:col-span-2">ঠিকানা<textarea name="address" required rows="2" class="field" placeholder="টোরাগড় উত্তরপাড়া, হাজীগঞ্জ"></textarea></label>
+          <label class="space-y-1 text-sm font-semibold sm:col-span-2">আবেদিত পদবী
+            <select name="role" class="field">
+              <option>সাধারণ সদস্য</option>
+              <option>কার্যনির্বাহী সদস্য</option>
+            </select>
+          </label>
+          <label class="flex items-start gap-3 rounded-xl bg-emerald-50 p-4 text-sm sm:col-span-2">
+            <input type="checkbox" required class="mt-1">
+            <span>আমি মাসিক চাঁদা ৳৫০ নিয়মিত পরিশোধ করতে এবং সংস্থার গঠনতন্ত্র মেনে চলতে সম্মত আছি।</span>
+          </label>
+          <div class="flex justify-end gap-3 sm:col-span-2">
+            <button type="reset" class="rounded-xl border border-slate-300 px-5 py-2.5 font-semibold text-slate-700">রিসেট</button>
+            <button type="submit" class="rounded-xl bg-forest px-6 py-3 font-bold text-amber-100">আবেদন জমা দিন</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section data-page="admin" class="page hidden">
+      <div id="admin-login" class="mx-auto max-w-md rounded-3xl border border-emerald-900/10 bg-white p-6 shadow-lg">
+        <h1 class="text-center text-2xl font-bold text-forest">এডমিন লগইন</h1>
+        <form id="login-form" class="mt-5 space-y-4">
+          <input id="admin-password" type="password" required class="field" placeholder="পাসওয়ার্ড">
+          <button type="submit" class="w-full rounded-xl bg-forest py-3 font-bold text-amber-100">লগইন করুন</button>
+        </form>
+        <p class="mt-4 rounded-xl bg-amber-50 p-3 text-center text-xs text-amber-900">প্রাথমিক পাসওয়ার্ড: <strong>admin2026</strong></p>
+      </div>
+      <div id="admin-panel" class="hidden space-y-5">
+        <div class="flex items-center justify-between rounded-3xl bg-forest p-6 text-white">
+          <div>
+            <div class="text-sm text-amber-300">এডমিন কন্ট্রোল সেন্টার</div>
+            <h1 class="text-2xl font-bold">সদস্য আবেদন ব্যবস্থাপনা</h1>
+          </div>
+          <button onclick="adminLogout()" class="rounded-xl bg-rose-600 px-4 py-2 text-sm font-bold">লগআউট</button>
+        </div>
+        <div class="rounded-3xl border border-emerald-900/10 bg-white p-6">
+          <h2 class="text-xl font-bold text-forest">জমা দেওয়া আবেদনসমূহ</h2>
+          <div id="applications" class="mt-4 space-y-3"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-12 border-t border-gold/30 bg-forest py-7 text-emerald-100">
+    <div class="mx-auto max-w-7xl px-4 text-center text-sm">
+      <div class="font-bold text-white">টোরাগড় উত্তরপাড়া আদর্শ ছাত্র কল্যাণ সংস্থা</div>
+      <div class="mt-1 text-amber-300">শিক্ষা • সেবা • ঐক্য | স্থাপিত: ২০২৬</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-2xl bg-forest px-5 py-3 text-sm font-semibold text-amber-100 shadow-xl"></div>
+
+  <style>
+    .field { width: 100%; margin-top: 0.25rem; border: 1px solid #d1d5db; border-radius: 0.75rem; padding: 0.65rem 0.75rem; outline: none; background: white; }
+    .field:focus { border-color: #0b5d3b; box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15); }
+  </style>
+
+  <script>
+    const noticeKey = 'tusks-notices';
+    const applicationKey = 'tusks-applications';
+    const defaultNotices = [
+      { title: '১১ ডিসেম্বর থেকে ৪০ দিন সালাত ক্যাম্পেইন শুরু', date: '৮ ডিসেম্বর ২০২৬', body: 'টোরাগড় উত্তরপাড়া জামে মসজিদে ৭ থেকে ১৪ বছর বয়সী শিক্ষার্থীদের জন্য ক্যাম্পেইন শুরু হবে।' },
+      { title: 'সদস্যপদ নিবন্ধন ও মাসিক চাঁদা সংগ্রহ', date: '৫ ডিসেম্বর ২০২৬', body: 'নতুন সদস্য আবেদনকারী ও অনুমোদিত সদস্যদের মাসিক চাঁদা স্বচ্ছভাবে কোষাধ্যক্ষের নিকট জমা দিতে হবে।' }
+    ];
+
+    function escapeHtml(value) {
+      return String(value || '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function showPage(page) {
+      document.querySelectorAll('.page').forEach(section => section.classList.add('hidden'));
+      document.querySelector(`[data-page="${page}"]`)?.classList.remove('hidden');
+      document.querySelectorAll('[data-nav]').forEach(button => {
+        const active = button.dataset.nav === page;
+        button.classList.toggle('bg-forest', active);
+        button.classList.toggle('text-amber-100', active);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getNotices() {
+      try {
+        return JSON.parse(localStorage.getItem(noticeKey)) || defaultNotices;
+      } catch {
+        return defaultNotices;
+      }
+    }
+
+    function renderNotices() {
+      const notices = getNotices();
+      const html = notices.map(notice => `
+        <article class="rounded-2xl border border-emerald-900/10 bg-white p-5 shadow-sm">
+          <div class="mb-2 text-xs font-bold text-amber-700">📅 ${escapeHtml(notice.date)}</div>
+          <h2 class="text-lg font-bold text-forest">${escapeHtml(notice.title)}</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-700">${escapeHtml(notice.body)}</p>
+        </article>
+      `).join('');
+      document.getElementById('notice-list').innerHTML = html;
+      document.getElementById('home-notices').innerHTML = html;
+    }
+
+    function getApplications() {
+      try {
+        return JSON.parse(localStorage.getItem(applicationKey)) || [];
+      } catch {
+        return [];
+      }
+    }
+
+    document.getElementById('membership-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const data = Object.fromEntries(new FormData(event.target).entries());
+      const application = { id: 'APP-' + Date.now().toString().slice(-8), submittedAt: new Date().toLocaleString('bn-BD'), ...data };
+      const applications = getApplications();
+      applications.unshift(application);
+      localStorage.setItem(applicationKey, JSON.stringify(applications));
+      event.target.reset();
+      showToast('আবেদন সফলভাবে জমা হয়েছে!');
+    });
+
+    document.getElementById('login-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const password = document.getElementById('admin-password').value;
+      if (password !== 'admin2026') {
+        showToast('ভুল পাসওয়ার্ড!');
+        return;
+      }
+      document.getElementById('admin-login').classList.add('hidden');
+      document.getElementById('admin-panel').classList.remove('hidden');
+      document.getElementById('admin-password').value = '';
+      renderApplications();
+    });
+
+    function adminLogout() {
+      document.getElementById('admin-panel').classList.add('hidden');
+      document.getElementById('admin-login').classList.remove('hidden');
+    }
+
+    function renderApplications() {
+      const applications = getApplications();
+      const container = document.getElementById('applications');
+      if (!applications.length) {
+        container.innerHTML = '<p class="rounded-xl bg-slate-50 p-4 text-sm text-slate-500">এখনো কোনো আবেদন জমা পড়েনি।</p>';
+        return;
+      }
+      container.innerHTML = applications.map(app => `
+        <article class="rounded-2xl border border-amber-200 bg-amber-50 p-4">
+          <div class="flex flex-wrap justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-slate-900">${escapeHtml(app.name)} <span class="text-xs font-normal text-slate-500">(${escapeHtml(app.id)})</span></h3>
+              <p class="mt-1 text-sm text-slate-700">📞 ${escapeHtml(app.phone)} • 🩸 ${escapeHtml(app.blood)} • 🎓 ${escapeHtml(app.institution)}</p>
+              <p class="mt-1 text-sm text-slate-700">📍 ${escapeHtml(app.address)} • পদবী: ${escapeHtml(app.role)}</p>
+            </div>
+            <span class="h-fit rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-forest">${escapeHtml(app.submittedAt)}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    renderNotices();
+    showPage('home');
+  </script>
+</body>
+</html>
